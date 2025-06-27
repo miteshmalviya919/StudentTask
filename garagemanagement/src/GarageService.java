@@ -10,8 +10,7 @@ public class GarageService {
         this.customersMap = new HashMap<>();
         this.availableService = new ArrayList<>();
         loadServices();
-    }
-
+    }Medically, yes — skin lightening is possible, but it has limits and risks. Treatments can improve tone and brightness, but changing your natural complexion permanently isn’t fully achievable or always safe.
     public void loadServices()
     {
         availableService.add(new Service("Car Wash",500));
